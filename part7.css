@@ -1,0 +1,36 @@
+ul {
+    list-style-type: none;
+}
+
+.post-item {
+    margin-bottom: 12px;
+    width: 500px;
+    height: 100px;
+    border-radius: 5px;
+    overflow: hidden;
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    background-color: #d9e9f2;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+#img_1 {
+    width: 140px;
+    height: 100px;
+    border-radius: 5px;
+}
+
+#link_1 {
+    padding-top: 40px;
+    text-decoration: none;
+    font-size: 17px;
+    color: #256484;
+}
+
+.post-item:hover {
+    background-color: yellow;
+    transform: translateY(-8px);
+}
+
+

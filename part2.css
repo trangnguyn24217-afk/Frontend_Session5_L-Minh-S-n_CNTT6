@@ -1,0 +1,27 @@
+.container {
+    text-align: center;
+}
+
+h1 {
+    color: black;
+    font-size: 30px;
+}
+
+.table {
+    width: 500px;
+    height: 200px;
+    border: none 1px gray;
+    text-align: center;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.header {
+    color: white;
+    background-color: #047bff;
+    height: 50px;
+}
+
+.rowGray {
+    background-color: #f2f2f2;
+}
